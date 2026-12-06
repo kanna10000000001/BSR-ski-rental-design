@@ -44,4 +44,5 @@ node scripts/check.js
 
 小程序体验版二维码：
 
-![板上有雪小程序体验版二维码（12月13日前有效）](docs/板上有雪体验版（12月13日前有效）.png)
+<img width="393" height="390" alt="板上有雪体验版（12月13日前有效）" src="https://github.com/user-attachments/assets/58e02338-a9d2-40ad-acb2-c5716cd29315" />
+
