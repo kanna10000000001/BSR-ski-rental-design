@@ -44,4 +44,4 @@ node scripts/check.js
 
 小程序体验版二维码：
 
-![小程序体验版二维码](docs/miniprogram-qr.png)
+![板上有雪小程序体验版二维码（12月13日前有效）](docs/板上有雪体验版（12月13日前有效）.png)
